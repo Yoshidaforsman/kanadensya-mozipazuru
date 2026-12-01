@@ -1,1 +1,0 @@
-# kanadensya-mozipazuru
